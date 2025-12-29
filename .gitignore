@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+generated_outputs/
+.idea/
+.vscode/
+*.pyc
+.env
+*.png
+*.ply
+*.spz
+

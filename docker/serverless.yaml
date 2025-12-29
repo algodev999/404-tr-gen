@@ -1,0 +1,13 @@
+version: "1.0"
+app_name: 404-base-miner
+
+containers:
+  - name: base-miner
+    resource: h100-small
+    image:  docker.io/cpalvarez/404-miner:latest
+    port: 10006
+    command: ["sh","-c"]
+    args: ["python serve.py"]
+    replicas:
+      min: 1
+      max: 1
